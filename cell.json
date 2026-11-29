@@ -7,12 +7,22 @@
   "description": "The film about Agile Cells: many types of cells working together in an agile way.",
   "lead": "c.productions-cells@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
-  "ends": "",
+  "members": [
+    "c.productions-cells (film lead",
+    "archived)",
+    "scene-smiths",
+    "critics",
+    "synthetic viewers",
+    "c.maestro",
+    "instagram.c"
+  ],
+  "status": "case study (finished)",
+  "started": "2026-11-28",
+  "ends": "2026-11-29",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
-    "working_media": "sgit vault (not git)"
+    "working_media": "sgit vault (not git)",
+    "film_record": "site/film/ (copied from Site__Agent__Studio site/productions/agile-cells/, 29 Nov 2026)",
+    "player": "https://studio.agents.sovereignweb.site/productions/agile-cells/"
   }
 }
